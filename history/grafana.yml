@@ -1,7 +1,7 @@
 url: https://grafana.hahmann-trier.de/api/health
 status: up
 code: 200
-responseTime: 517
-lastUpdated: 2026-11-30T03:49:19.177Z
+responseTime: 311
+lastUpdated: 2026-12-01T11:18:18.551Z
 startTime: 2026-11-15T09:27:56.044Z
 generator: Upptime <https://github.com/upptime/upptime>
