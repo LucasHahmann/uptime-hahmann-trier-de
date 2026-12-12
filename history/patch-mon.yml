@@ -1,7 +1,7 @@
 url: https://patch.hahmann-trier.de/health
-status: down
-code: 504
-responseTime: 30388
-lastUpdated: 2026-12-11T11:52:10.280Z
+status: up
+code: 200
+responseTime: 347
+lastUpdated: 2026-12-12T02:40:29.106Z
 startTime: 2026-11-15T09:27:57.389Z
 generator: Upptime <https://github.com/upptime/upptime>
