@@ -1,7 +1,7 @@
 url: https://hedgedoc.hahmann-trier.de
-status: up
-code: 200
-responseTime: 775
-lastUpdated: 2026-12-26T02:41:07.498Z
+status: degraded
+code: 504
+responseTime: 30390
+lastUpdated: 2026-12-26T16:34:48.771Z
 startTime: 2026-11-15T09:27:21.620Z
 generator: Upptime <https://github.com/upptime/upptime>
