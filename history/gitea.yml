@@ -1,7 +1,7 @@
 url: https://git.hahmann-trier.de/api/healthz
-status: down
-code: 504
-responseTime: 30302
-lastUpdated: 2026-12-26T16:33:03.294Z
+status: up
+code: 200
+responseTime: 461
+lastUpdated: 2026-12-27T02:04:00.199Z
 startTime: 2025-02-18T13:25:30.904Z
 generator: Upptime <https://github.com/upptime/upptime>
